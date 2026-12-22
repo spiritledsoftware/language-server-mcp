@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived & Deprecated:** This repository is archived and no longer maintained. It is superseded by [spiritledsoftware/lspctl](https://github.com/spiritledsoftware/lspctl).
+
 <div align="center">
   <h1>language-server-mcp</h1>
   <p><strong>Language Server Protocol tools for any Model Context Protocol host.</strong></p>
